@@ -1,0 +1,54 @@
+:root {
+  --apoc-bg: #0a0a0a;
+  --apoc-fg: #e6e6e6;
+  --blood: #8b0000;
+  --rust: #b34727;
+  --ash: #6b6b6b;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+html, body { margin: 0; background: var(--apoc-bg); color: var(--apoc-fg); }
+body {
+  font-family: 'Barlow Condensed', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.app-root {
+  min-height: 100%;
+}
+
+/* Bloody knife cursor */
+body { cursor: url('/assets/cursors/knife-bloody.png') 6 2, auto; }
+
+/* Light/Dark themes */
+body[data-theme="apocalypse"] {
+  --apoc-bg: #050505;
+  --apoc-fg: #dcdcdc;
+}
+body[data-theme="survival"] {
+  --apoc-bg: #151515;
+  --apoc-fg: #fafafa;
+}
+
+.blood-text {
+  font-family: 'Cinzel Decorative', serif;
+  color: var(--blood);
+  text-shadow: 0 1px 0 #400, 0 0 24px rgba(139,0,0,0.6);
+  letter-spacing: 0.06em;
+}
+
+.page-section {
+  padding: 88px 24px 48px;
+}
+
+.cinematic-title {
+  font-size: 56px;
+  line-height: 1.05;
+  margin: 0 0 8px;
+}
+.cinematic-subtitle { color: var(--ash); margin: 0 0 24px; }
+
+/* Utility */
+.container { max-width: 1200px; margin: 0 auto; }
+
+.hidden { display: none; }
